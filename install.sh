@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-URL="https://github.com/yeabisra-b/tclip/releases/download/v0.1.1/tclip"
+URL="https://github.com/yeabisra-b/tclip/releases/download/v.0.1.2/tclip"
 TARGET_DIR="$HOME/.local/bin"
 TARGET_FILE="$TARGET_DIR/tclip"
 
